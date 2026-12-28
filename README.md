@@ -2,7 +2,9 @@
 
 A small quadcopter with a Wi-Fi camera, built from separate parts. It flew.
 
-<img src="images/frame.jpg" width="420" alt="The bare quadcopter frame, seen from above">
+![The drone flying past trees and a building](images/flying.gif)
+
+*The finished drone in flight.*
 
 **Bachelor's third-year project, team of 4.** Terna Engineering College, University of Mumbai, 2023 to 2024.
 
@@ -12,6 +14,8 @@ A small quadcopter with a Wi-Fi camera, built from separate parts. It flew.
 - Mounted the four motors and wired them.
 
 My teammates and I worked on the rest together.
+
+<img src="images/frame.jpg" width="320" alt="The bare quadcopter frame, seen from above">
 
 ## Parts
 
